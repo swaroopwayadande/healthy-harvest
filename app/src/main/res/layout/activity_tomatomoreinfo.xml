@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:background="?attr/colorSecondary"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".tomatomoreinfo">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4: Second Top-Dressing (40–45 Days After Transplanting) (दुसरी टॉप ड्रेसिंग (लागवडीनंतर 40–45 दिवसांनी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply the remaining ¼ Nitrogen using Urea.
+If needed, add Potassium again for fruit development (20–30 kg/ha).(उरलेला ¼ नायट्रोजन युरिया स्वरूपात द्या.
+फळधारणेसाठी गरज भासल्यास पोटॅशियम (20–30 किलो/हेक्टर) पुन्हा द्या.)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="5: Micronutrient Management (सूक्ष्म अन्नद्रव्य व्यवस्थापन)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1.Calcium (Ca): Prevents blossom end rot. Apply Calcium Nitrate (CaNO₃) or spray Calcium Chloride.
+2.Magnesium (Mg): Apply Magnesium Sulphate (10–15 kg/ha) if deficiency appears.
+3.Zinc, Boron, and Iron: Apply as foliar sprays during flowering and fruit set if deficiency symptoms occur.1.(कॅल्शियम (Ca): फळाला काळा डाग (Blossom End Rot) येणे टाळण्यासाठी कॅल्शियम नायट्रेट (CaNO₃) द्या किंवा कॅल्शियम क्लोराईडचा फवारणी स्प्रे करा.
+2.मॅग्नेशियम (Mg): कमतरता दिसल्यास मॅग्नेशियम सल्फेट (10–15 किलो/हेक्टर) वापरा.
+झिं3.क, बोरॉन व आयर्न (Fe): कमतरतेची लक्षणे दिसल्यास फुलोरा आणि फळधारणेच्या टप्प्यावर फोलिअर स्प्रे करा.)
+"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="6:Fertigation (for drip irrigation) (फर्टिगेशन (ड्रिप सिंचनासाठी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Use water-soluble fertilizers through drip system in split doses.
+Weekly fertigation schedule improves nutrient efficiency.(पाण्यात विद्राव्य (water-soluble) खते ड्रिपद्वारे हप्त्यांमध्ये द्या.
+साप्ताहिक फर्टिगेशन कार्यक्रम खते शोषणास मदत करतो व उत्पन्न वाढवतो.)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="7:Irrigation and Weed Control (सिंचन व तण नियंत्रण)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Keep soil moist but not waterlogged.
+Critical stages for water: flowering, fruit setting, and fruit development.
+Weed regularly or use mulch to conserve moisture.(माती नेहमी आर्द्र (moist) ठेवा, पण पाणी साचणार नाही याची काळजी घ्या.
+पाण्याचे महत्त्वाचे टप्पे: फुलोरा, फळधारणा आणि फळवाढ.
+तणनियंत्रण नियमित करा किंवा मल्चिंग वापरून आर्द्रता टिकवा.
+)"/>
+</LinearLayout>

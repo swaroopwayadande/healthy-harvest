@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="?attr/colorSecondary"
+    android:layout_height="match_parent"
+    tools:context=".sugarcanein">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="1:Soil Testing (Before Planting)(मातीची चाचणी (लावणीपूर्वी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Why: To know soil nutrient levels and pH.
+What to test: Nitrogen (N), Phosphorus (P), Potassium (K), pH, organic matter.
+Ideal pH for sugarcane: 6.0 to 7.5(का करावी: मातीतील अन्नद्रव्यांचे प्रमाण आणि pH (अम्लता/क्षारता) समजण्यासाठी.
+काय तपासावे: नायट्रोजन (N), फॉस्फरस (P), पोटॅशियम (K), pH आणि सेंद्रिय पदार्थ.
+ऊस पिकासाठी आदर्श pH: 6.0 ते 7.5
+
+)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="2:Basal Fertilizer Application (At Planting Time)(मूल खतांचा वापर (लावणीच्या वेळी)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply: NPK fertilizer or DAP + MOP (Muriate of Potash).
+Suggested dose (per hectare):
+1.Nitrogen (N): 150–200 kg
+2.Phosphorus (P₂O₅): 60–80 kg
+3.Potassium (K₂O): 60–120 kg(काय वापरावे: NPK खत किंवा DAP + MOP (म्युरिएट ऑफ पोटॅश).
+प्रस्तावित मात्रा (प्रति हेक्टर):
+1.नायट्रोजन (N): 150–200 किलो
+2.फॉस्फरस (P₂O₅): 60–80 किलो
+3.पोटॅशियम (K₂O): 60–120 किलो)
+"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="2:First Top-Dressing (30–45 Days After Planting)(पहिलं टॉप-ड्रेसिंग (लावणीनंतर ३०–४५ दिवसांनी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply: Urea or Ammonium Sulphate (for Nitrogen).
+Rate: 1/3 to 1/2 of total Nitrogen dose.
+Method: Side dressing along the rows, followed by light earthing-up and irrigation.(काय वापरावे: युरिया किंवा अमोनियम सल्फेट (नायट्रोजनसाठी).
+प्रमाण: एकूण नायट्रोजन डोसमधील १/३ ते १/२ भाग.
+पद्धत: ओळीच्या बाजूने खत टाका, त्यानंतर हलकी भर देणे आणि पाणी देणे आवश्यक आहे)"/>
+
+    <Button
+        android:id="@+id/sugarcanebtn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center"
+        android:text="More Info(अधिक माहिती)" />
+</LinearLayout>

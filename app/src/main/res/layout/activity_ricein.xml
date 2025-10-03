@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="?attr/colorSecondary"
+    tools:context=".ricein">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Before Planting (Basal Dose)(पेरणीपूर्व खत व्यवस्थापन (बेसल डोस)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="When: Before or at the time of transplanting or sowing
+
+Why: To prepare the soil with essential nutrients for early growth
+Fertilizers:
+1.Urea (Nitrogen - N): 25% of total amount
+2.DAP (Phosphorus - P): Full dose (or SSP if preferred)
+3.MOP (Potassium - K): 50% of total amount
+4.Zinc Sulphate: 10–25 kg/ha(कधी करावे?
+लागवडीपूर्वी किंवा रोपांची पुनर्लागवड करताना
+का करावे?
+मातीला सुरुवातीसाठी आवश्यक अन्नद्रव्ये देऊन पीक मजबुतीने वाढावे यासाठी
+खते:
+युरिया (नायट्रोजन - N): एकूण प्रमाणातील २५%
+DAP (स्फुरद - P): पूर्ण प्रमाणात (किंवा SSP वापरू शकता)
+MOP (पालाश - K): एकूण प्रमाणातील ५०%
+झिंक सल्फेट: १०–२५ किलो/हेक्टर (झिंक कमतरतेच्या जमिनीसाठी))"/>
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=" 2. Tillering Stage (20–25 Days After Transplanting)(टिल्लरिंग टप्पा (२०–२५ दिवसांनी पुनर्लागवडीनंतर))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="When: When plants start producing side shoots (tillers)
+Why: This is a key growth stage, so nitrogen is very important
+Fertilizers:
+1.Urea: 25–35% of total amount
+2.MOP (Potash): If split, apply remaining 50%(कधी करावे?
+जेव्हा रोपे बाजूच्या फांद्या (टिलर) बनवू लागतात
+का करावे?
+या टप्प्यावर नायट्रोजन आवश्यक असतो कारण हा पीक वाढीचा महत्त्वाचा काळ असतो
+खते:
+युरिया: एकूण प्रमाणातील २५–३५%
+MOP (पालाश): जर अर्धवट दिले असेल तर उरलेले ५०% आता द्या)"/>
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3. Panicle Initiation Stage (45–55 Days After Transplanting)(पॅनिकल
+ इनीशिएशन टप्पा (४५–५५ दिवसांनी पुनर्लागवडीनंतर)
+कधी करावे?)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="When: When the rice plant starts forming the grain head inside
+Why: Supports flowering and grain formation
+Fertilizers:
+Remaining Urea: 30–50% (final dose)
+Micronutrients: Boron or zinc if leaves turn pale or spikelets are empty(कधी करावे?
+जेव्हा धान्य तयार करणारा भाग (पॅनिकल
+) झाडात तयार होतो
+का करावे?
+फुलोऱ्याचा विकास आणि धान्य निर्मितीसाठी
+खते:
+उरलेली युरिया: ३०–५०% (अंतिम डोस)
+सूक्ष्म अन्नद्रव्ये: पाने फिकट दिसत असतील किंवा शेंगा रिकाम्या वाटत असतील तर बोरॉन किंवा झिंक द्या)"/>
+
+    <Button
+        android:id="@+id/ricebtn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        android:text="More Info(अधिक माहिती)" />
+
+
+</LinearLayout>

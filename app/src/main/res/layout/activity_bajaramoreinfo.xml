@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:background="?attr/colorSecondary"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".bajaramoreinfo">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="4:Top Dressing (30–35 Days After Sowing)(टॉप ड्रेसिंग (30–35 दिवस पेरणी नंतर))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply the remaining dose of Nitrogen (20–30 kg/ha) using Urea.
+Ensure moisture is available before and after application for better absorption.
+Do light weeding and earthing up after fertilizer application.(शिल्लक नायट्रोजन (20–30 किलो/हेक्टर) युरिया वापरून लावा.
+वापरण्यापूर्वी आणि नंतर मातीमध्ये आवश्यक ओलावा असावा, ज्यामुळे खत अधिक चांगले शोषले जाईल.
+खत लावल्यानंतर हलके तण निकाली काढा आणि माती उचलून द्या.)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="5:Micronutrient Management(सूक्ष्म अन्नद्रव्य व्यवस्थापन)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Zinc: Apply 25 kg/ha of Zinc Sulphate if deficiency is suspected.
+Boron: Apply 1–2 kg Borax/ha as foliar spray during flowering if deficiency occurs.
+Micronutrient sprays are effective during early flowering stages.(झिंक (Zinc): झिंकची कमतरता असल्यास 25 किलो/हेक्टर झिंक सल्फेट लावा.
+बोरॉन (Boron): कमतरता दिसल्यास 1–2 किलो बोरॅक्स/हेक्टर फ्लोरल स्प्रे म्हणून वापरा.
+सूक्ष्म अन्नद्रव्यांचे स्प्रे फुलोरा येण्याच्या प्रारंभिक टप्प्यात प्रभावी असतात.)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="6:Irrigation and Weed Control(सिंचन आणि तण नियंत्रण)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bajra is drought-tolerant but moisture stress during flowering reduces yield.
+Critical stage for irrigation: booting to flowering.
+First 30–40 days are critical for weed control. Do manual weeding or use recommended herbicides.(खतांचा शोषण योग्य ओलावा असताना अधिक चांगला होतो.
+प्रथम 30–40 दिवसां दरम्यान तण नियंत्रण महत्त्वाचे आहे. हाताने तण काढणे किंवा हर्बीसाईड वापरून तण नियंत्रण करा.
+)"/>
+</LinearLayout>

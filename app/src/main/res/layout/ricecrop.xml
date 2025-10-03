@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RiceCrop"
+    android:padding="16dp">
+
+    <!-- Row 1 -->
+    <ImageView
+        android:id="@+id/rice"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        app:srcCompat="@drawable/rice1"
+        android:layout_marginLeft="20dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+
+    <ImageView
+        android:id="@+id/wheat"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        android:layout_marginRight="20dp"
+        app:srcCompat="@drawable/wheat1"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Row 2 -->
+    <ImageView
+        android:id="@+id/maize"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        app:srcCompat="@drawable/maize1"
+        android:layout_marginLeft="20dp"
+        app:layout_constraintTop_toBottomOf="@id/rice"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <ImageView
+        android:id="@+id/sugarcane"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        android:layout_marginRight="20dp"
+        app:srcCompat="@drawable/sugarcane1"
+        app:layout_constraintTop_toBottomOf="@id/wheat"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <!-- Row 3 -->
+    <ImageView
+        android:id="@+id/groundnut"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        android:layout_marginLeft="20dp"
+        app:srcCompat="@drawable/groundnut1"
+        app:layout_constraintTop_toBottomOf="@id/maize"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <ImageView
+        android:id="@+id/bajara"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        app:srcCompat="@drawable/bajara1"
+        android:layout_marginRight="20dp"
+        app:layout_constraintTop_toBottomOf="@id/sugarcane"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <!-- Row 4 -->
+    <ImageView
+        android:id="@+id/tomato"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        android:layout_marginLeft="20dp"
+        app:srcCompat="@drawable/tomato1"
+        app:layout_constraintTop_toBottomOf="@id/groundnut"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <ImageView
+        android:id="@+id/cotton"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        android:layout_marginRight="20dp"
+        app:srcCompat="@drawable/cotton1"
+        app:layout_constraintTop_toBottomOf="@id/bajara"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

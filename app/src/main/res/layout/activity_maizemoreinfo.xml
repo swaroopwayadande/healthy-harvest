@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="?attr/colorSecondary"
+    android:layout_height="match_parent"
+    tools:context=".maizemoreinfo">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="4:Second Top-Dressing (6–8 Weeks After Planting)(दुसरे टॉप-ड्रेसिंग (लावणीनंतर ६–८ आठवडे))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply: A second dose of Urea or CAN.
+Purpose: Supports grain filling and plant maturity.
+Rate: Same as the first top-dressing, or less if the crop is doing well.(काय वापरावे: युरिया किंवा कॅन यांचे दुसरे डोस द्या.
+उद्देश: दाणे भरणे आणि पीक परिपक्व होण्यासाठी मदत करतो.
+प्रमाण: पहिल्या टॉप-ड्रेसिंगइतकेच, किंवा पीक चांगले वाढत असेल तर थोडे कमी.)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="5:Watering and Weed Control(पाणी देणे आणि तण नियंत्रण)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fertilizer efficiency depends on adequate moisture.
+Keep the field weed-free, especially during the first 6–8 weeks.(खताचा प्रभावकारक वापर योग्य आर्द्रतेवर अवलंबून असतो.
+शेतीत तण रहित परिस्थिती ठेवा, विशेषतः पहिल्या ६–८ आठवड्यांत.)
+"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="6: Post-Harvest Soil Care(हंगामानंतरची मातीची निगा)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add organic matter after harvest.
+Avoid continuous use of chemical fertilizers — rotate crops to maintain soil health.(काढणीनंतर मातीमध्ये सेंद्रिय पदार्थ (कंपोस्ट, शेणखत) मिसळा.
+सतत रासायनिक खते वापरणे टाळा — जमिनीचे आरोग्य टिकवण्यासाठी पीक फेरपालट (crop rotation) करा.)"/>
+</LinearLayout>

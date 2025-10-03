@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="?attr/colorSecondary"
+    android:layout_height="match_parent"
+    tools:context=".sugarcanemoreinfo">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4:Second Top-Dressing (60–75 Days After Planting)(दुसरे टॉप-ड्रेसिंग (लावणीनंतर ६०–७५ दिवसांनी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply: Remaining Nitrogen and Potassium.
+Method: Band placement or broadcasting, followed by weeding and earthing-up.(काय वापरावे: उर्वरित नायट्रोजन आणि पोटॅशियम.
+पद्धत: पट्टी पद्धतीने किंवा फवारणी पद्धतीने खत टाका, त्यानंतर तण नियंत्रण व भर देणे आवश्यक आहे.)
+"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="5:Micronutrient Management(सूक्ष्मअन्नद्रव्य व्यवस्थापन)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Zinc (Zn): Apply 25 kg Zinc Sulphate/ha if deficiency is suspected.
+Iron (Fe), Boron (B), and Manganese (Mn): Apply as foliar sprays if deficiency symptoms appear.
+Foliar sprays: Useful during tillering and elongation phases.(झिंक (Zn): झिंकची कमतरता असल्यास २५ किलो झिंक सल्फेट प्रति हेक्टर प्रमाणात द्या.
+आयर्न (Fe), बोरॉन (B), मँगनीज (Mn): या अन्नद्रव्यांची कमतरता असल्यास फवारणीद्वारे द्यावीत.
+फवारणी: टिलरिंग (फाटे फुटण्याचा काळ) आणि वाढीच्या टप्प्यावर फायदेशीर ठरते.)
+"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="6: Trash Mulching (After 3 Months)(ऊस कचरा मल्चिंग (३ महिन्यानंतर))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply sugarcane trash between rows to:
+Conserve moisture
+Improve microbial activity
+Gradually increase organic matter(ओळींच्या दरम्यान उसाचा कचरा (ट्रॅश) टाका, जेणेकरून:
+मातीतील आर्द्रता टिकून राहते
+सूक्ष्मजीवांची क्रिया सुधारते
+सेंद्रिय पदार्थाचे प्रमाण हळूहळू वाढते)"/>
+</LinearLayout>

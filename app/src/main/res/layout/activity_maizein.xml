@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="?attr/colorSecondary"
+    android:layout_height="match_parent"
+    tools:context=".maizein">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1: Soil Testing (Before Planting)(मातीची चाचणी (लावणीपूर्वी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Why: Determines nutrient levels and pH.
+What to do: Collect soil samples 0–20 cm deep and send them to a lab.
+Target pH for maize: 5.8–7.0
+Key nutrients to test for: Nitrogen (N), Phosphorus (P), Potassium (K), and organic matter.(का करावी: मातीतील अन्नद्रव्यांचे प्रमाण आणि pH (अम्लता/क्षारता) समजण्यासाठी.
+कसे करावे:
+मातीची नमुने ०–२० से.मी. खोल घेऊन प्रयोगशाळेत तपासणीसाठी पाठवा.
+मका पिकासाठी योग्य pH: 5.8 ते 7.0
+मुख्य अन्नद्रव्ये तपासण्यासाठी:
+नायट्रोजन (N), फॉस्फरस (P), पोटॅशियम (K) आणि सेंद्रिय पदार्थ (organic matter).)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2:Basal Fertilizer Application (Planting Time)(मूल खतांचा वापर (लावणीच्या वेळी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Timing: At planting.
+Apply: Compound fertilizer like NPK (e.g., 15:15:15 or 17:17:17).
+Rate: 200–300 kg/ha (adjust based on soil test).
+Placement: 5 cm beside and 5 cm below the seed to avoid burning                                                                                                   (वेळ: बियाणे लावताना.
+काय वापरावे: मिश्र खत जसे की NPK (उदा. 15:15:15 किंवा 17:17:17).
+प्रमाण: 200–300 किलो प्रति हेक्टर (मातीच्या चाचणीवर आधारित प्रमाण समायोजित करा).
+ठेवण्याची पद्धत: बीजातून 5 से.मी. बाजूला आणि 5 से.मी. खोल लावा, जेणेकरून बियाणे जळणार नाही.)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3:Top-Dressing (2–3 Weeks After Germination)(टॉप-ड्रेसिंग (उगमानंतर २–३ आठवडे))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply: Nitrogen-rich fertilizer like Urea (46% N) or CAN (Calcium Ammonium Nitrate).
+Rate: 100–150 kg/ha of Urea or 150–200 kg/ha of CAN.
+Timing: When plants are knee-high (3–4 weeks after planting).
+Method: Band placement or side dressing near the base of the plants, then cover with soil.                                           (काय वापरावे: नायट्रोजनयुक्त खत जसे की युरिया (46% N) किंवा कॅन (कॅल्शियम अ‍ॅमोनियम नायट्रेट).
+प्रमाण: युरिया 100–150 किलो प्रति हेक्टर किंवा कॅन 150–200 किलो प्रति हेक्टर.
+वेळ: झाडे गुडघ्याएवढी उंच झाल्यावर (लावणीनंतर ३–४ आठवडे).
+पद्धत: झाडाच्या मुळाजवळ बाजूला पट्टी पद्धतीने खत टाका आणि नंतर मातीने झाकून टाका.)"/>
+
+    <Button
+        android:id="@+id/maizebtn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:text="More Info(अधिक माहिती)" />
+
+
+</LinearLayout>

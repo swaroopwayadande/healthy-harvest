@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AgriCrop"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".cottondisease"
+            android:exported="false" />
+        <activity
+            android:name=".tomatodisease"
+            android:exported="false" />
+        <activity
+            android:name=".bajaradisease"
+            android:exported="false" />
+        <activity
+            android:name=".groundnutdisease"
+            android:exported="false" />
+        <activity
+            android:name=".sugarcanedisease"
+            android:exported="false" />
+        <activity
+            android:name=".maizedisease"
+            android:exported="false" />
+        <activity
+            android:name=".wheatdisease"
+            android:exported="false" />
+        <activity
+            android:name=".ricedisease"
+            android:exported="false" />
+        <activity
+            android:name=".cottonmoreinfo"
+            android:exported="false" />
+        <activity
+            android:name=".tomatomoreinfo"
+            android:exported="false" />
+        <activity
+            android:name=".bajaramoreinfo"
+            android:exported="false" />
+        <activity
+            android:name=".groundnutmoreinfo"
+            android:exported="false" />
+        <activity
+            android:name=".sugarcanemoreinfo"
+            android:exported="false" />
+        <activity
+            android:name=".maizemoreinfo"
+            android:exported="false" />
+        <activity
+            android:name=".wheatmoreinfo"
+            android:exported="false" />
+        <activity
+            android:name=".ricemoreinfo"
+            android:exported="false" />
+        <activity
+            android:name=".cottonin"
+            android:exported="false" />
+        <activity
+            android:name=".tomatoin"
+            android:exported="false" />
+        <activity
+            android:name=".bajarain"
+            android:exported="false" />
+        <activity
+            android:name=".groundnutin"
+            android:exported="false" />
+        <activity
+            android:name=".sugarcanein"
+            android:exported="false" />
+        <activity
+            android:name=".maizein"
+            android:exported="false" />
+        <activity
+            android:name=".wheatin"
+            android:exported="false" />
+        <activity
+            android:name=".ricein"
+            android:exported="false" />
+        <activity
+            android:name=".RiceCrop"
+            android:exported="false" />
+        <activity
+            android:name=".KhataBook"
+            android:exported="false" />
+        <activity
+            android:name=".MarketActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WeatherActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ContactActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NewsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SchemesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DiseaseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MyCropActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ClimateActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HomePage"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SignupActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

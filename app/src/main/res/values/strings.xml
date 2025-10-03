@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AgriCrop</string>
+    <string name="view_details">Crop Info\n</string>
+    <string name="crop_image">Crop imag inof\n</string>
+</resources>

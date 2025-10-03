@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/material_dynamic_primary90"
+    tools:context=".ricedisease">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1.Red Rot:( हा रोग खोडामध्ये लालसर रंग व पांढऱ्या आडव्या पट्ट्यांसह कुज निर्माण करतो.)"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/dsugarcane1"
+        android:layout_width="250dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/dsugarcane1"
+        android:contentDescription="@string/crop_image"
+        android:clickable="true"
+        android:layout_gravity="center"
+        android:focusable="true"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2.Grassy Shoot Disease:(पया रोगामुळे ऊसाच्या जागी गवती फूट तयार होते आणि झाड लहान राहते.)"
+        android:textColor="@color/black"
+        android:layout_marginTop="20dp"
+        android:textStyle="bold"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/dsugarcane2"
+        android:layout_width="250dp"
+        android:layout_height="110dp"
+        android:src="@drawable/dsugarcane2"
+        android:layout_marginTop="20dp"
+        android:contentDescription="@string/crop_image"
+        android:clickable="true"
+        android:layout_gravity="center"
+        android:focusable="true"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3.Ratoon Stunting:(या रोगामुळे ऊसाची दुसरी पिके (रॅटून) खूपच खुंट वाढतात व उत्पादन घटते.)"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/dsugarcane3"
+        android:layout_width="250dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/dsugarcane3"
+        android:contentDescription="@string/crop_image"
+        android:clickable="true"
+        android:layout_gravity="center"
+        android:focusable="true"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:textColor="@color/black"
+        android:layout_marginTop="35dp"
+        android:text="Note : For fertilizer click to the Image ||  टीप: खतांची माहिती मिळवण्यासाठी प्रतिमेवर क्लिक करा"/>
+
+
+
+
+</LinearLayout>

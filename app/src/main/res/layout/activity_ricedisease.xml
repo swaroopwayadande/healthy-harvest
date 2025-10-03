@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/material_dynamic_primary90"
+    tools:context=".ricedisease">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Blast :(भातावर ब्लास्ट रोग आल्यामुळे पानांवर तपकिरी डाग पडतात आणि उत्पादनात घट येते.)"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/drice1"
+        android:layout_width="250dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/driceblast"
+        android:contentDescription="@string/crop_image"
+        android:clickable="true"
+        android:layout_gravity="center"
+        android:focusable="true"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2.Sheath Blight :(शेतीमध्ये भात पिकावर शिथ ब्लाईट रोग आल्यास पानाच्या खालील भागावर करडसर तपकिरी डाग पडतात.)"
+        android:textColor="@color/black"
+        android:layout_marginTop="20dp"
+        android:textStyle="bold"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/drice2"
+        android:layout_width="250dp"
+        android:layout_height="110dp"
+        android:src="@drawable/drice2"
+        android:layout_marginTop="20dp"
+        android:contentDescription="@string/crop_image"
+        android:clickable="true"
+        android:layout_gravity="center"
+        android:focusable="true"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3.Tungro Virus:(भात पिकावर टुंग्रो विषाणू रोग आल्यास पाने पिवळीसर व नारिंगी दिसतात आणि झाडाची वाढ खुंटते.)"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/drice3"
+        android:layout_width="250dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/drice3"
+        android:contentDescription="@string/crop_image"
+        android:clickable="true"
+        android:layout_gravity="center"
+        android:focusable="true"
+        />
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:textColor="@color/black"
+    android:layout_marginTop="35dp"
+    android:text="Note : For fertilizer click to the Image ||  टीप: खतांची माहिती मिळवण्यासाठी प्रतिमेवर क्लिक करा"/>
+
+
+
+
+</LinearLayout>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:background="?attr/colorSecondary"
+    android:layout_height="match_parent"
+    tools:context=".groundnutmoreinfo">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4: Gypsum Application (30–40 Days After Sowing)(जिप्समचा वापर (पेरणीनंतर ३०–४० दिवसांनी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Why: Supplies calcium and sulfur, which are essential for pod formation.
+Rate: 200–400 kg/ha
+Apply near the root zone or in the inter-row area, then lightly incorporate with soil and irrigate.(का करावा: कॅल्शियम आणि सल्फर मिळण्यासाठी, जे शेंगा बनण्याकरिता अत्यावश्यक आहेत.
+प्रमाण: 200–400 किलो प्रति हेक्टर
+कसा वापरावा: मुळाजवळ किंवा ओळींमधील जागेत टाका, नंतर थोडी माती मिसळा आणि पाणी द्या.
+)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="5: Micronutrient Management(सूक्ष्मअन्नद्रव्य व्यवस्थापन)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Zinc (Zn): If deficient, apply 25 kg Zinc Sulphate/ha.
+Boron (B): Apply 1–2 kg Borax/ha if symptoms of deficiency are visible.
+Foliar sprays of micronutrients can be given during flowering and pegging stages.(झिंक (Zn): झिंकची कमतरता असल्यास २५ किलो झिंक सल्फेट प्रति हेक्टर द्या.
+बोरॉन (B): कमतरतेची लक्षणे आढळल्यास १–२ किलो बोरेक्स प्रति हेक्टर फवारणीने द्या.
+फवारणी: सूक्ष्मअन्नद्रव्यांची फवारणी फुलोऱ्याच्या व शेंगा लागण्याच्या टप्प्यावर करावी.
+)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="6:Irrigation and Weed Control(पाणी व्यवस्थापन आणि तण नियंत्रण)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fertilizer uptake improves with adequate moisture.
+First 45 days are critical for weed control — use hand weeding or herbicides.(खतांचे प्रभावी शोषण योग्य आर्द्रतेवर अवलंबून असते.
+पहिल्या ४५ दिवसांमध्ये तण नियंत्रण अत्यंत महत्त्वाचे आहे — हाताने तण काढणे किंवा तणनाशके वापरणे फायदेशीर ठरते.)"/>
+</LinearLayout>

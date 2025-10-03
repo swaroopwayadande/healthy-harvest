@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/material_dynamic_primary90"
+    tools:context=".ricedisease">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1.Downy Mildew :(या रोगामुळे पानांवर पांढऱ्या धुरकट पट्ट्या तयार होतात आणि झाडाचा विकास खुंटतो.)"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/dmaize1"
+        android:layout_width="250dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/dmaize1"
+        android:contentDescription="@string/crop_image"
+        android:clickable="true"
+        android:layout_gravity="center"
+        android:focusable="true"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2.Turcicum Leaf Blight :(पानांवर लांबट तपकिरी डाग दिसतात जे कालांतराने मोठे होतात आणि पाने वाळतात.)"
+        android:textColor="@color/black"
+        android:layout_marginTop="20dp"
+        android:textStyle="bold"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/dmaize2"
+        android:layout_width="250dp"
+        android:layout_height="110dp"
+        android:src="@drawable/dmaize2"
+        android:layout_marginTop="20dp"
+        android:contentDescription="@string/crop_image"
+        android:clickable="true"
+        android:layout_gravity="center"
+        android:focusable="true"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3.Charcoal Rot:(हा रोग मका, सोयाबीन, व गहू यासारख्या पिकांमध्ये खोड किंवा मुळ्यांच्या भागात काळसर कुज निर्माण करतो. झाडे अचानक वाळतात आणि खोडात राखेसारखा पदार्थ तयार होतो.)"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/dmaize3"
+        android:layout_width="250dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/dmaize3"
+        android:contentDescription="@string/crop_image"
+        android:clickable="true"
+        android:layout_gravity="center"
+        android:focusable="true"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:textColor="@color/black"
+        android:layout_marginTop="35dp"
+        android:text="Note : For fertilizer click to the Image ||  टीप: खतांची माहिती मिळवण्यासाठी प्रतिमेवर क्लिक करा"/>
+
+
+
+
+</LinearLayout>

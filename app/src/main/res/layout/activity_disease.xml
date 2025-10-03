@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorAccent"
+    tools:context=".RiceCrop"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/drice"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="40dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/drice" />
+
+    <ImageView
+        android:id="@+id/dwheat"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        android:layout_marginStart="224dp"
+        android:layout_marginTop="40dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/dwheat" />
+
+    <ImageView
+        android:id="@+id/dmaize"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="204dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/dmaize" />
+
+    <ImageView
+        android:id="@+id/dsugarcane"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        android:layout_marginStart="224dp"
+        android:layout_marginTop="204dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/dsugarcane" />
+
+    <ImageView
+        android:id="@+id/dgroundnut"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="376dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/dgroundnut" />
+
+    <ImageView
+        android:id="@+id/dbajara"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        android:layout_marginStart="224dp"
+        android:layout_marginTop="376dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/dbajara" />
+
+    <ImageView
+        android:id="@+id/dtomato"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="540dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/dtomato" />
+
+    <ImageView
+        android:id="@+id/dcotton"
+        android:layout_width="119dp"
+        android:layout_height="134dp"
+        android:layout_marginStart="224dp"
+        android:layout_marginTop="540dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/dcotton" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

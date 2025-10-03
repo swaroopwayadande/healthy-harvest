@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="?attr/colorSecondary"
+    tools:context=".wheatin">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1: Soil Testing (Pre-planting)(पमृदा चाचणी (पेरणीपूर्वी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Why: To determine nutrient levels (N, P, K, pH, etc.).
+How: Send soil samples to a lab 2–3 months before sowing.
+Target pH: 6.0 to 7.0 is ideal for wheat.(का करावी: मातीतील अन्नद्रव्यांचे प्रमाण (N, P, K, pH इत्यादी) जाणून घेण्यासाठी.
+कसे करावे: पेरणीच्या २–३ महिने आधी मातीचे नमुने प्रयोगशाळेत तपासणीसाठी पाठवा.
+लक्ष्य pH: गहूसाठी 6.0 ते 7.0 pH आदर्श आहे.)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2: Basal Application (Before or During Sowing)(पायाभूत खत देणे (पेरणीपूर्वी किंवा पेरणीवेळी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="When: During final land preparation or at sowing.
+Apply:
+1.Phosphorus: Entire dose (e.g., 40-60 kg P₂O₅/ha)
+2.Potassium: Entire dose (e.g., 40-50 kg K₂O/ha)
+3.Nitrogen: Apply 25–30% of total dose (starter dose)
+4.Micronutrients: Based on test (e.g., Zinc at 25 kg ZnSO₄/ha)(केव्हा: शेवटच्या जमीन तयार करण्याच्या वेळी किंवा पेरणी करताना.
+खते देणे:
+1.स्फुरद (Phosphorus): पूर्ण मात्रा द्या (उदा. ४०–६० किलो P₂O₅ प्रति हेक्टर)
+2.पालाश (Potassium): पूर्ण मात्रा द्या (उदा. ४०–५० किलो K₂O प्रति हेक्टर)
+3.नायट्रोजन (Nitrogen): एकूण मात्रेपैकी २५–३०% प्रारंभिक मात्रा द्या
+4.सूक्ष्म अन्नद्रव्ये: मृदा चाचणीवर आधारित (उदा. झिंक – २५ किलो ZnSO₄ प्रति हेक्टर))"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3: Top Dressing (After Sowing)( टॉप ड्रेसिंग (पेरणीनंतर))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="First Top Dressing: At tillering stage (20–30 days after sowing)
+Apply 40–50% of total Nitrogen dose.
+Second Top Dressing: At booting or early heading stage
+Apply remaining Nitrogen dose.(पहिली टॉप ड्रेसिंग: कोंब फुटण्याच्या अवस्थेत (पेरणीनंतर २०–३० दिवसांनी)
+👉 एकूण नायट्रोजन मात्रेपैकी ४०–५०% द्या
+दुसरी टॉप ड्रेसिंग: गुच्छ तयार होण्याची किंवा फुलोऱ्याची सुरुवात होण्याच्या अवस्थेत
+👉 उर्वरित नायट्रोजन मात्रा द्या)"/>
+
+    <Button
+        android:id="@+id/wheatbtn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center"
+        android:text="More Info(अधिक माहिती)" />
+
+
+</LinearLayout>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSecondary"
+    tools:context=".ricemoreinfo">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4. Grain Filling Stage (Optional, ~65–75 Days)(धान्य भराव टप्पा (ऐच्छिक, सुमारे ६५–७५ दिवसांनी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="When: After flowering, while grains are forming
+Why: Some farmers give a light dose of nitrogen to boost yield
+Fertilizer (optional):
+Urea (light dose): Only if crop looks weak or leaves pale(कधी करावे?
+फुलोरण्यानंतर, जेव्हा धान्य भरायला लागते
+का करावे?
+काही शेतकरी उत्पादन वाढवण्यासाठी हलकी नायट्रोजनची मात्रा देतात
+खत (ऐच्छिक):
+युरिया (हलकी मात्रा): फक्त झाडे कमकुवत दिसत असतील किंवा पाने फिकट झाल्यासच द्या)"/>
+</LinearLayout>

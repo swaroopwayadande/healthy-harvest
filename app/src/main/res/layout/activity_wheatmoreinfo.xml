@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSecondary"
+    tools:context=".wheatmoreinfo">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="4: Foliar Feeding (Optional)(पानांवर फवारणी (ऐच्छिक))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="When: If deficiencies are visible or during stress periods.
+How: Spray micronutrients (zinc, boron, etc.) with water.(केव्हा: पिकात अन्नद्रव्यांची कमतरता दिसल्यास किंवा ताणाच्या काळात.
+कसे करावे: झिंक, बोरॉन यांसारखी सूक्ष्म अन्नद्रव्ये पाण्यात मिसळून पानांवर फवारणी करा.)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="5: Monitor Crop Growth(पिकाची वाढ निरीक्षणात ठेवणे)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Watch for:
+1.Yellowing leaves → Nitrogen deficiency
+2.Purple tint → Phosphorus deficiency
+3.Weak stems → Potassium deficiency(पिकामध्ये खालील लक्षणे पाहा:
+1.पानांचा पिवळसरपणा → नायट्रोजनची कमतरता
+2.जांभळसर छटा → स्फुरदाची कमतरता
+3.कमकुवत देठ → पालाशची कमतरता)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="6: Post-Harvest Soil Care(काढणीनंतर मातीची निगा)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add organic matter (e.g., compost or farmyard manure).
+Consider legume crop rotation to restore nitrogen.(सेंद्रिय पदार्थ जसे की कंपोस्ट किंवा शेणखत घाला.
+नायट्रोजनची पुनर्पूर्ती करण्यासाठी कडधान्यांची पिके घ्या (पिकांची फेरपालट करा).)"/>
+
+
+</LinearLayout>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="@color/material_dynamic_primary90"
+    android:layout_height="match_parent"
+    tools:context=".wheatdisease">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Rusts (yellow, brown, black):(रतामळ्याचे प्रकार: पिवळे रतामळे, तपकिरी रतामळे, आणि काळे रतामळे.)"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/dwheat1"
+        android:layout_width="250dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/dwheat1"
+        android:contentDescription="@string/crop_image"
+        android:clickable="true"
+        android:layout_gravity="center"
+        android:focusable="true"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:text="2.Loose Smut:(हा रोग गव्हाच्या लोंब्यावर काळ्या भुकट गाठी निर्माण करतो.)"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/dwheat2"
+        android:layout_width="250dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/dwheat2"
+        android:contentDescription="@string/crop_image"
+        android:clickable="true"
+        android:layout_gravity="center"
+        android:focusable="true"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:text="3.Karnal Bunt:(या रोगामुळे गव्हाचे दाणे काळसर व कुजलेले दिसतात, आणि त्यांना वास येतो.)"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        tools:ignore="MissingConstraints" />
+
+    <ImageView
+        android:id="@+id/dwheat3"
+        android:layout_width="250dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/dwheat3"
+        android:contentDescription="@string/crop_image"
+        android:clickable="true"
+        android:layout_gravity="center"
+        android:focusable="true"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:textColor="@color/black"
+        android:layout_marginTop="35dp"
+        android:text="Note : For fertilizer click to the Image ||  टीप: खतांची माहिती मिळवण्यासाठी प्रतिमेवर क्लिक करा"/>
+
+</LinearLayout>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:background="?attr/colorSecondary"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".cottonin">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1: Soil Testing (Before Sowing)(माती परीक्षण (पेरणीपूर्वी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Why: To determine nutrient availability and soil pH.
+Test for:
+1.Nitrogen (N)
+2.Phosphorus (P)
+3.Potassium (K)
+4.Organic carbon
+pH
+Ideal pH for cotton: 6.0 to 7.5(उद्देश: मातीतील अन्नद्रव्यांची उपलब्धता आणि pH जाणून घेण्यासाठी.
+कशासाठी चाचणी घ्यावी:
+1.नायट्रोजन (N)
+2.फॉस्फरस (P)
+3.पोटॅशियम (K)
+4.सेंद्रिय कार्बन
+pH
+कापूस पिकासाठी आदर्श pH: 6.0 ते 7.5)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="2:Basal Fertilizer Application (At Sowing)(मूल खतांचा वापर (पेरणीच्या वेळी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Recommended dose (per hectare):
+1.Nitrogen (N): 100–120 kg
+2.Phosphorus (P₂O₅): 40–60 kg
+3.Potassium (K₂O): 40–60 kg
+➡️ Apply 50% of Nitrogen, and full dose of Phosphorus and Potassium at sowing.
+Use DAP, Urea, and MOP.(प्रती हेक्टर शिफारशीत मात्रा:
+1.नायट्रोजन (N): 100–120 किलो
+2.फॉस्फरस (P₂O₅): 40–60 किलो
+3.पोटॅशियम (K₂O): 40–60 किलो
+➡️ पेरणीच्या वेळी 50% नायट्रोजन आणि पूर्ण फॉस्फरस व पोटॅशियम द्यावे.
+वापरावयाची खते: DAP, युरिया, आणि MOP)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="1:First Top-Dressing (30–35 Days After Sowing)(पहिली टॉप ड्रेसिंग (पेरणीनंतर 30–35 दिवसांनी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply 25% of Nitrogen dose using Urea or Ammonium Sulphate.
+Do light earthing-up and provide irrigation afterward(उर्वरित नायट्रोजनच्या 25% मात्रा युरिया किंवा अमोनियम सल्फेट च्या स्वरूपात द्यावी.
+खत देऊन झाल्यावर हलकी भर देणे (earthing-up) करावी आणि सिंचन करावे.)"/>
+
+    <Button
+        android:id="@+id/cottonbtn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center"
+        android:text="More Info(अधिक माहिती)" />
+</LinearLayout>

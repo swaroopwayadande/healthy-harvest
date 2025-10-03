@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:background="?attr/colorSecondary"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".bajarain">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1: Soil Testing (Before Planting)(मातीची चाचणी (लावणीपूर्वी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Purpose: To check nutrient levels and soil pH.
+What to test: Nitrogen (N), Phosphorus (P), Potassium (K), organic carbon, pH.
+Ideal pH for bajra: 6.5 to 7.5 (उद्देश: मातीतील अन्नद्रव्यांचे प्रमाण आणि pH (अम्लता/क्षारता) तपासणे.
+काय तपासावे:
+1.नायट्रोजन (N)
+2.फॉस्फरस (P)
+3.पोटॅशियम (K)
+4.सेंद्रिय कार्बन
+pH
+बाजरीसाठी आदर्श pH: 6.5 ते 7.5)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2:Seed Treatment (Before Sowing)(बियाण्याची प्रक्रिया (पेरणीपूर्वी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Treat seeds with a fungicide like Thiram or Carbendazim to prevent seed-borne diseases.
+Use biofertilizer like Azospirillum or PSB for better nitrogen and phosphorus uptake.(बियाण्यांवर थिरॅम किंवा कार्बेन्डाझिम यासारख्या बुरशीनाशकाची प्रक्रिया करा, जेणेकरून बियाणाद्वारे पसरणाऱ्या रोगांपासून संरक्षण मिळेल.
+ऍझोस्पिरिलम किंवा PSB (Phosphate Solubilizing Bacteria) यासारखे जैवखते वापरा, जे नायट्रोजन आणि फॉस्फरसचे शोषण सुधारतात.)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3:Basal Fertilizer Application (At Sowing)(मूल खतांचा वापर (पेरणीच्या वेळी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Recommended dose (per hectare):
+1.Nitrogen (N): 40–60 kg
+2.Phosphorus (P₂O₅): 20–30 kg
+3.Potassium (K₂O): 20–30 kg
+Use fertilizers like DAP (for P) and Urea (for N).(प्रस्तावित मात्रा (प्रति हेक्टर):
+1.नायट्रोजन (N): 40–60 किलो
+2.फॉस्फरस (P₂O₅): 20–30 किलो
+3.पोटॅशियम (K₂O): 20–30 किलो
+वापरण्यासाठी खतांचे प्रकार:
+DAP (फॉस्फरससाठी)
+युरिया (नायट्रोजनसाठी))"/>
+
+    <Button
+        android:id="@+id/bajarabtn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center"
+        android:text="More Info(अधिक माहिती)" />
+</LinearLayout>

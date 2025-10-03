@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:background="?attr/colorSecondary"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".cottonmoreinfo">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4:Second Top-Dressing (60–65 Days After Sowing) (दुसरी टॉप ड्रेसिंग (पेरणीनंतर 60–65 दिवसांनी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Apply remaining 25% of Nitrogen.
+Add Potassium if signs of deficiency are observed (leaf curling, yellowing edges).(उरलेले 25% नायट्रोजन युरियाच्या स्वरूपात द्यावे.
+पोटॅशियमची कमतरता (पानांची गुंडाळी, कडांचा पिवळसरपणा) दिसल्यास पोटॅशियम अतिरिक्त द्या.
+
+)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="5:Micronutrient Management ( सूक्ष्म अन्नद्रव्य व्यवस्थापन)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1.Zinc (Zn): If deficient, apply 25 kg/ha Zinc Sulphate or use foliar spray.
+2.Boron (B): Apply 1–2 kg Borax/ha or foliar spray during flowering and boll formation.
+3.Magnesium (Mg): Use Magnesium Sulphate if leaves show interveinal chlorosis.(झिंक (Zn): कमतरता असल्यास 25 किलो/हेक्टर झिंक सल्फेट द्या किंवा फोलिअर स्प्रे करा.
+बोरॉन (B): 1–2 किलो बोरेक्स/हेक्टर द्या किंवा फुलोरा व बोंड तयार होण्याच्या टप्प्यावर फवारणी करा.
+मॅग्नेशियम (Mg): मॅग्नेशियम सल्फेट कमतरतेसाठी द्या (पानांमध्ये शिरांमधील पिवळसरपणा असल्यास).)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="6:Fertigation (for drip systems) (फर्टिगेशन (ड्रिप सिंचनासाठी))"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Use water-soluble fertilizers like Urea, MAP, and MOP in split doses weekly or bi-weekly.
+Fertigation improves efficiency and reduces labor.(युरिया, MAP, आणि MOP यासारखी पाण्यात विद्राव्य खते आठवड्याला किंवा पंधरवड्याला टप्प्याटप्प्याने द्या.
+फर्टिगेशन मुळे अन्नद्रव्यांची कार्यक्षमता वाढते आणि मजुरीचा खर्च कमी होतो.)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="7:Irrigation and Weed Control (सिंचन व तण नियंत्रण)"
+        android:textStyle="bold"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Maintain adequate soil moisture, especially during square formation, flowering, and boll filling stages.
+Weed control is crucial in the first 45–60 days using hand weeding or pre/post-emergent herbicides.(माती आर्द्र ठेवावी, विशेषतः स्क्वेअर फॉर्मेशन, फुलोरा आणि बोंड भरण्याच्या टप्प्यांवर.
+पेरणीनंतर पहिल्या 45–60 दिवसांमध्ये तण नियंत्रण अतिशय महत्त्वाचे आहे.
+हाताने तण काढणे किंवा योग्य pre/post-emergent तणनाशके वापरावीत.)"/>
+</LinearLayout>
